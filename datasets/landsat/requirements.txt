@@ -1,2 +1,2 @@
 stactools-landsat==0.2.4
-pystac-client>=0.4.0
+pystac-client==0.9.0
